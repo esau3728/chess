@@ -1,0 +1,18 @@
+node_modules/
+.gradle/
+build/
+local.properties
+*.apk
+*.log
+.DS_Store
+
+# Server data: player ratings, Google accounts and sessions (personal data)
+server/data/
+.env
+.env.*
+!.env.example
+
+# iOS: build output and the project XcodeGen generates from ios/project.yml
+ios/build-sim/
+ios/ChessApp.xcodeproj/
+xcuserdata/
